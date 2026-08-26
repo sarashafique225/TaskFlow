@@ -9,7 +9,7 @@ https://task-flow-opal-psi.vercel.app/
 https://taskflow-vllj.onrender.com/api
 
 ## 📱 LinkedIn Post
-View the full TaskFlow demo walkthrough
+View the full TaskFlow demo walkthrough(#https://lnkd.in/p/dZFzgA9d)
 
 ## ✨ Features
 
